@@ -1,18 +1,25 @@
-name: Daily quotes endpoint validation
+name: Daily quotes verified archive
 on:
   workflow_dispatch:
   push:
     paths:
       - '.github/workflows/collect-daily-quotes.yml'
       - 'scripts/collect_daily_quotes.py'
+  schedule:
+    - cron: '30 7,8,10 * * 1-5'
 permissions:
-  contents: read
+  contents: write
+concurrency:
+  group: daily-quotes-archive
+  cancel-in-progress: false
 jobs:
-  probe:
+  collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -24,3 +31,13 @@ jobs:
           name: quotes-diagnostic
           path: output/quotes_diagnostic.json
           retention-days: 14
+      - name: Commit verified records
+        if: always()
+        run: |
+          if [[ -z "$(git status --porcelain -- data/daily_quotes.csv)" ]]; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/daily_quotes.csv
+          git commit -m "Archive dual-verified daily quotes"
+          git pull --rebase origin main
+          git push origin HEAD:main
