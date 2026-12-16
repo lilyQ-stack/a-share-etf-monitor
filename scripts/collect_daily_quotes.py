@@ -22,7 +22,7 @@ for code in codes:
         q=[]
         try: q=get("https://qt.gtimg.cn/q="+code).text.split("~")
         except Exception: pass
-        accepted=[]; conflicts=[]
+        accepted=[]; conflicts=[]; differences=[]
         for i,a in enumerate(t):
             day=a[0]
             if day>today or (day==today and (now.hour,now.minute)<(15,30)): continue
@@ -31,7 +31,9 @@ for code in codes:
             o,c,h,l,v=map(D,a[1:6]);v*=100
             tol=D("0.005") if code=="sh000001" else D("0.000001")
             if not (0<l<=min(o,c)<=max(o,c)<=h and v>=0 and all(abs(z-D(b[k]))<=tol for z,k in zip((o,h,l,c),("open","high","low","close"))) and v==D(b["volume"])):
-                conflicts.append(day);continue
+                conflicts.append(day)
+                differences.append(dict(date=day,tencent=a,sina=b,price_deltas=[str(z-D(b[k])) for z,k in zip((o,h,l,c),("open","high","low","close"))],volume_delta=str(v-D(b["volume"]))))
+                continue
             turnover=""
             if len(q)>37 and q[30][:8]==day.replace("-","") and q[30][8:12]>="1500":
                 try:
@@ -47,7 +49,7 @@ for code in codes:
                 record=old[key].copy()
                 if turnover and not record["turnover_cny"]: record["turnover_cny"]=turnover
             rows[key]=record;accepted.append(day)
-        diagnostics.append(dict(code=code,accepted=accepted,conflicts=conflicts,latest_source_date=t[-1][0]))
+        diagnostics.append(dict(code=code,accepted=accepted,conflicts=conflicts,differences=differences[-8:],latest_source_date=t[-1][0]))
         if not accepted or conflicts: failures.append(code)
         if (now.hour,now.minute)>=(15,30) and t[-1][0]==today and today not in accepted: failures.append(code)
     except Exception as e:
