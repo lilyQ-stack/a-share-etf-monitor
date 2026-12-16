@@ -1,0 +1,25 @@
+name: Daily quotes endpoint validation
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/collect-daily-quotes.yml'
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install "requests>=2.31,<3"
+      - run: python scripts/collect_daily_quotes.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: quotes-diagnostic
+          path: output/quotes_diagnostic.json
+          retention-days: 14
