@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - '.github/workflows/collect-daily-quotes.yml'
+      - 'scripts/collect_daily_quotes.py'
 permissions:
   contents: read
 jobs:
