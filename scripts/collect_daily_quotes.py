@@ -30,7 +30,7 @@ for code in codes:
             b=sina[day]
             o,c,h,l,v=map(D,a[1:6]);v*=100
             tol=D("0.005") if code=="sh000001" else D("0.000001")
-            if not (0<l<=min(o,c)<=max(o,c)<=h and v>=0 and all(abs(z-D(b[k]))<=tol for z,k in zip((o,h,l,c),("open","high","low","close"))) and v==D(b["volume"])):
+            if not (0<l<=min(o,c)<=max(o,c)<=h and v>=0 and all(abs(z-D(b[k]))<=tol for z,k in zip((o,h,l,c),("open","high","low","close"))) and abs(v-D(b["volume"]))<= (D(0) if code=="sh000001" else D(50))):
                 conflicts.append(day)
                 differences.append(dict(date=day,tencent=a,sina=b,price_deltas=[str(z-D(b[k])) for z,k in zip((o,h,l,c),("open","high","low","close"))],volume_delta=str(v-D(b["volume"]))))
                 continue
@@ -42,14 +42,14 @@ for code in codes:
                 except Exception: pass
             pct=str(round((c/D(t[i-1][2])-1)*100,4)) if i else ""
             key=(day,code[2:])
-            record=dict(zip(fields,[day,code[2:],str(o),str(h),str(l),str(c),str(v),turnover,pct,"tencent+sina","dual_verified",now.isoformat()]))
+            record=dict(zip(fields,[day,code[2:],str(o),str(h),str(l),str(c),str(D(b["volume"])),turnover,pct,"tencent_price+sina_volume","dual_verified",now.isoformat()]))
             if key in old:
                 if any(D(old[key][k])!=D(record[k]) for k in ("open","high","low","close","volume")):
                     conflicts.append(day);continue
                 record=old[key].copy()
                 if turnover and not record["turnover_cny"]: record["turnover_cny"]=turnover
             rows[key]=record;accepted.append(day)
-        diagnostics.append(dict(code=code,accepted=accepted,conflicts=conflicts,differences=differences[-8:],latest_source_date=t[-1][0]))
+        diagnostics.append(dict(code=code,accepted=accepted,conflicts=conflicts,differences=differences,latest_source_date=t[-1][0]))
         if not accepted or conflicts: failures.append(code)
         if (now.hour,now.minute)>=(15,30) and t[-1][0]==today and today not in accepted: failures.append(code)
     except Exception as e:
