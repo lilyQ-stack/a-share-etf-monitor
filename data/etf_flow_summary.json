@@ -1,6 +1,6 @@
 {
   "as_of_clearing_date": "2026-12-23",
-  "generated_at_cst": "2026-12-24T10:18:28.383806+08:00",
+  "generated_at_cst": "2026-12-24T10:20:53.019516+08:00",
   "note": "indicative net creation estimates, not actual cash flow; conversion announcement verification pending",
   "samples": {
     "baseline_8": {
@@ -168,10 +168,10 @@
       },
       "20": {
         "沪深300": {
-          "complete": false,
-          "verified_daily_rows": 57,
+          "complete": true,
+          "verified_daily_rows": 60,
           "required_daily_rows": 60,
-          "estimated_net_cny": null,
+          "estimated_net_cny": "70836028740.0000",
           "share_direction": "mixed",
           "fund_directions": {
             "510300": "up",
@@ -181,7 +181,7 @@
         },
         "上证50": {
           "complete": false,
-          "verified_daily_rows": 18,
+          "verified_daily_rows": 19,
           "required_daily_rows": 20,
           "estimated_net_cny": null,
           "share_direction": "up",
@@ -190,40 +190,40 @@
           }
         },
         "上证180": {
-          "complete": false,
-          "verified_daily_rows": 19,
+          "complete": true,
+          "verified_daily_rows": 20,
           "required_daily_rows": 20,
-          "estimated_net_cny": null,
+          "estimated_net_cny": "15790800.0000",
           "share_direction": "up",
           "fund_directions": {
             "510180": "up"
           }
         },
         "中证500": {
-          "complete": false,
-          "verified_daily_rows": 19,
+          "complete": true,
+          "verified_daily_rows": 20,
           "required_daily_rows": 20,
-          "estimated_net_cny": null,
+          "estimated_net_cny": "5191192160.0000",
           "share_direction": "up",
           "fund_directions": {
             "510500": "up"
           }
         },
         "中证1000": {
-          "complete": false,
-          "verified_daily_rows": 19,
+          "complete": true,
+          "verified_daily_rows": 20,
           "required_daily_rows": 20,
-          "estimated_net_cny": null,
+          "estimated_net_cny": "13266979800.0000",
           "share_direction": "up",
           "fund_directions": {
             "512100": "up"
           }
         },
         "科创50": {
-          "complete": false,
-          "verified_daily_rows": 19,
+          "complete": true,
+          "verified_daily_rows": 20,
           "required_daily_rows": 20,
-          "estimated_net_cny": null,
+          "estimated_net_cny": "39658533300.0000",
           "share_direction": "up",
           "fund_directions": {
             "588080": "up"
@@ -231,7 +231,7 @@
         },
         "all": {
           "complete": false,
-          "verified_daily_rows": 151,
+          "verified_daily_rows": 159,
           "required_daily_rows": 160,
           "estimated_net_cny": null,
           "share_direction": "mixed",
@@ -417,10 +417,10 @@
       },
       "20": {
         "沪深300": {
-          "complete": false,
-          "verified_daily_rows": 77,
+          "complete": true,
+          "verified_daily_rows": 80,
           "required_daily_rows": 80,
-          "estimated_net_cny": null,
+          "estimated_net_cny": "70630329060.0000",
           "share_direction": "mixed",
           "fund_directions": {
             "510300": "up",
@@ -431,7 +431,7 @@
         },
         "上证50": {
           "complete": false,
-          "verified_daily_rows": 18,
+          "verified_daily_rows": 19,
           "required_daily_rows": 20,
           "estimated_net_cny": null,
           "share_direction": "up",
@@ -440,40 +440,40 @@
           }
         },
         "上证180": {
-          "complete": false,
-          "verified_daily_rows": 19,
+          "complete": true,
+          "verified_daily_rows": 20,
           "required_daily_rows": 20,
-          "estimated_net_cny": null,
+          "estimated_net_cny": "15790800.0000",
           "share_direction": "up",
           "fund_directions": {
             "510180": "up"
           }
         },
         "中证500": {
-          "complete": false,
-          "verified_daily_rows": 19,
+          "complete": true,
+          "verified_daily_rows": 20,
           "required_daily_rows": 20,
-          "estimated_net_cny": null,
+          "estimated_net_cny": "5191192160.0000",
           "share_direction": "up",
           "fund_directions": {
             "510500": "up"
           }
         },
         "中证1000": {
-          "complete": false,
-          "verified_daily_rows": 19,
+          "complete": true,
+          "verified_daily_rows": 20,
           "required_daily_rows": 20,
-          "estimated_net_cny": null,
+          "estimated_net_cny": "13266979800.0000",
           "share_direction": "up",
           "fund_directions": {
             "512100": "up"
           }
         },
         "科创50": {
-          "complete": false,
-          "verified_daily_rows": 19,
+          "complete": true,
+          "verified_daily_rows": 20,
           "required_daily_rows": 20,
-          "estimated_net_cny": null,
+          "estimated_net_cny": "39658533300.0000",
           "share_direction": "up",
           "fund_directions": {
             "588080": "up"
@@ -481,7 +481,7 @@
         },
         "all": {
           "complete": false,
-          "verified_daily_rows": 171,
+          "verified_daily_rows": 179,
           "required_daily_rows": 180,
           "estimated_net_cny": null,
           "share_direction": "mixed",

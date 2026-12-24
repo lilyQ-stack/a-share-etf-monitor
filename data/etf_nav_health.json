@@ -1,5 +1,5 @@
 {
-  "generated_at_cst": "2026-12-24T10:18:28.383806+08:00",
+  "generated_at_cst": "2026-12-24T10:20:53.019516+08:00",
   "funds": {
     "510300": {
       "expected": 40,
@@ -7,15 +7,15 @@
       "requested_end": "2026-12-23",
       "source_counts": {
         "eastmoney": 40,
-        "sina": 20
+        "sina": 40
       },
       "errors": {},
       "conflicts": [],
       "collected_or_refreshed": 40,
       "quality_counts": {
         "official_manager": 0,
-        "dual_public": 20,
-        "single_public": 20
+        "dual_public": 40,
+        "single_public": 0
       },
       "latest_expected": "2026-12-23",
       "latest_verified": "2026-12-23"
@@ -26,15 +26,15 @@
       "requested_end": "2026-12-23",
       "source_counts": {
         "eastmoney": 40,
-        "sina": 20
+        "sina": 40
       },
       "errors": {},
       "conflicts": [],
       "collected_or_refreshed": 40,
       "quality_counts": {
         "official_manager": 0,
-        "dual_public": 20,
-        "single_public": 20
+        "dual_public": 40,
+        "single_public": 0
       },
       "latest_expected": "2026-12-23",
       "latest_verified": "2026-12-23"
@@ -45,31 +45,31 @@
       "requested_end": "2026-12-23",
       "source_counts": {
         "eastmoney": 40,
-        "sina": 20
+        "sina": 40
       },
       "errors": {},
       "conflicts": [],
       "collected_or_refreshed": 40,
       "quality_counts": {
         "official_manager": 0,
-        "dual_public": 20,
-        "single_public": 20
+        "dual_public": 40,
+        "single_public": 0
       },
       "latest_expected": "2026-12-23",
       "latest_verified": "2026-12-23"
     },
     "159919": {
       "expected": 58,
-      "requested_start": "2026-09-28",
+      "requested_start": "2026-12-15",
       "requested_end": "2026-12-23",
       "source_counts": {
-        "eastmoney": 58,
-        "sina": 20,
-        "jsfund_official": 58
+        "eastmoney": 7,
+        "sina": 7,
+        "jsfund_official": 7
       },
       "errors": {},
       "conflicts": [],
-      "collected_or_refreshed": 58,
+      "collected_or_refreshed": 7,
       "quality_counts": {
         "official_manager": 58,
         "dual_public": 0,
@@ -84,15 +84,15 @@
       "requested_end": "2026-12-23",
       "source_counts": {
         "eastmoney": 40,
-        "sina": 20
+        "sina": 40
       },
       "errors": {},
       "conflicts": [],
       "collected_or_refreshed": 40,
       "quality_counts": {
         "official_manager": 0,
-        "dual_public": 20,
-        "single_public": 20
+        "dual_public": 40,
+        "single_public": 0
       },
       "latest_expected": "2026-12-23",
       "latest_verified": "2026-12-23"
@@ -103,15 +103,15 @@
       "requested_end": "2026-12-23",
       "source_counts": {
         "eastmoney": 40,
-        "sina": 20
+        "sina": 40
       },
       "errors": {},
       "conflicts": [],
       "collected_or_refreshed": 40,
       "quality_counts": {
         "official_manager": 0,
-        "dual_public": 20,
-        "single_public": 20
+        "dual_public": 40,
+        "single_public": 0
       },
       "latest_expected": "2026-12-23",
       "latest_verified": "2026-12-23"
@@ -122,15 +122,15 @@
       "requested_end": "2026-12-23",
       "source_counts": {
         "eastmoney": 40,
-        "sina": 20
+        "sina": 40
       },
       "errors": {},
       "conflicts": [],
       "collected_or_refreshed": 40,
       "quality_counts": {
         "official_manager": 0,
-        "dual_public": 20,
-        "single_public": 20
+        "dual_public": 40,
+        "single_public": 0
       },
       "latest_expected": "2026-12-23",
       "latest_verified": "2026-12-23"
@@ -141,15 +141,15 @@
       "requested_end": "2026-12-23",
       "source_counts": {
         "eastmoney": 40,
-        "sina": 20
+        "sina": 40
       },
       "errors": {},
       "conflicts": [],
       "collected_or_refreshed": 40,
       "quality_counts": {
         "official_manager": 0,
-        "dual_public": 20,
-        "single_public": 20
+        "dual_public": 40,
+        "single_public": 0
       },
       "latest_expected": "2026-12-23",
       "latest_verified": "2026-12-23"
@@ -160,15 +160,15 @@
       "requested_end": "2026-12-23",
       "source_counts": {
         "eastmoney": 40,
-        "sina": 20
+        "sina": 40
       },
       "errors": {},
       "conflicts": [],
       "collected_or_refreshed": 40,
       "quality_counts": {
         "official_manager": 0,
-        "dual_public": 20,
-        "single_public": 20
+        "dual_public": 40,
+        "single_public": 0
       },
       "latest_expected": "2026-12-23",
       "latest_verified": "2026-12-23"
@@ -178,7 +178,7 @@
   "split_check": "event field + apparent NAV return consistency + large share change guard; official conversion announcements not independently exhaustively checked",
   "latest_clearing_date": "2026-12-23",
   "nav_rows": 378,
-  "provisional_daily_flow_rows": 189,
+  "provisional_daily_flow_rows": 345,
   "flow_complete": {
     "baseline_8": {
       "1": true,
