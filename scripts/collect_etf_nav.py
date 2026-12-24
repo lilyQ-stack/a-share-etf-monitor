@@ -19,6 +19,9 @@ HEALTH={"generated_at_cst":NOW,"funds":{},"method":"daily change in cleared shar
 EM="https://api.fund.eastmoney.com/f10/lsjz"
 SINA="https://stock.finance.sina.com.cn/fundInfo/view/FundInfo_LSJZ.php"
 JS="https://www.jsfund.cn/Services/cn/jsp/product/NavHistory.jsp"
+# Exact official cash distribution review; cash dividends do not change the share count.
+CASH_DIVIDENDS={("2026-12-02","510050"): (Decimal("0.052"),"https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-11-25/510050_20261125_6HA6.pdf")}
+HEALTH["reviewed_cash_distributions"]=[{"date":d,"code":c,"cash_per_unit_cny":str(v[0]),"official_notice":v[1]} for (d,c),v in CASH_DIVIDENDS.items()]
 session=requests.Session()
 session.headers.update({"User-Agent":"Mozilla/5.0 (compatible; ETF-data-audit/1.0)","Accept":"*/*"})
 def get(url, filename, params=None, headers=None):
@@ -187,20 +190,24 @@ def main():
             v=num(cur.get("unit_nav"));p=num(prior.get("unit_nav"));ret=num(cur.get("reported_return_pct"))
             delta=shares[d,code]-shares[prev,code] if (prev,code) in shares else None
             amount=None
+            event=cur.get("event","").strip()
+            cash=CASH_DIVIDENDS.get((d,code))
+            cash_verified=cash is not None and num(event)==cash[0]
+            event_review=cash[1] if cash_verified else ""
             good=("official_manager","dual_public")
             if delta is None: status="missing_previous_clearing_day"
             elif cur.get("verification") not in good: status="unverified_current_nav"
             elif prior.get("verification") not in good or not p or ret is None: status="unverified_split_check"
-            elif cur.get("event") and cur["event"].strip() not in ("","-","—","--","无","None"): status="distribution_or_conversion_event_review"
-            elif abs((v/p-1)*100-ret)>Decimal("0.30") or abs(delta/shares[prev,code])>Decimal("0.20"): status="possible_conversion_review"
+            elif event not in ("","-","—","--","无","None") and not cash_verified: status="distribution_or_conversion_event_review"
+            elif abs(((v+(cash[0] if cash_verified else Decimal(0)))/p-1)*100-ret)>Decimal("0.30") or abs(delta/shares[prev,code])>Decimal("0.20"): status="possible_conversion_review"
             else:
                 amount=delta*v
                 status="provisional_estimate"
             flow[d,code]={"date":d,"previous_date":prev,"code":code,"index":CODES[code],"shares":str(shares[d,code]),
               "previous_shares":str(shares[prev,code]) if (prev,code) in shares else "",
               "delta_shares":str(delta) if delta is not None else "","unit_nav":str(v) if v is not None else "",
-              "nav_verification":cur.get("verification","missing"),"estimated_net_cny":str(amount) if amount is not None else "","status":status}
-    flowfields=["date","previous_date","code","index","shares","previous_shares","delta_shares","unit_nav","nav_verification","estimated_net_cny","status"]
+              "nav_verification":cur.get("verification","missing"),"event_review":event_review,"estimated_net_cny":str(amount) if amount is not None else "","status":status}
+    flowfields=["date","previous_date","code","index","shares","previous_shares","delta_shares","unit_nav","nav_verification","event_review","estimated_net_cny","status"]
     put_csv(DATA/"etf_net_flows.csv",[flow[k] for k in sorted(flow)],flowfields)
     summary={"as_of_clearing_date":days[-1],"generated_at_cst":NOW,"note":"indicative net creation estimates, not actual cash flow; conversion announcement verification pending","samples":{}}
     for name,codes in (("baseline_8",BASE),("expanded_9",list(CODES))):
