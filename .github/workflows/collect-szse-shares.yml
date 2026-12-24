@@ -1,0 +1,56 @@
+name: SZSE 159919 clearing shares (validation)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/collect_szse_shares.py'
+      - '.github/workflows/collect-szse-shares.yml'
+  schedule:
+    # Beijing 07:25 Tue-Sat (UTC Mon-Fri 23:25)
+    - cron: '25 23 * * 1-5'
+permissions:
+  contents: write
+concurrency:
+  group: szse-shares-history
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install HTTP client
+        run: pip install "requests>=2.31,<3"
+      - name: Collect and validate independent SZSE history
+        run: python scripts/collect_szse_shares.py
+      - name: Upload official response and diagnostic
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: szse-shares-diagnostic
+          path: |
+            output/szse_raw.json
+            output/szse_diagnostic.json
+          if-no-files-found: warn
+          retention-days: 14
+      - name: Commit only validated SZSE share records
+        if: success()
+        run: |
+          if [[ -z "$(git status --porcelain -- data/szse_shares.csv)" ]]; then
+            echo "No new verified share rows"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/szse_shares.csv
+          git commit -m "Append verified SZSE 159919 clearing share records"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main || exit 1
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 3
+          done
+          exit 1
