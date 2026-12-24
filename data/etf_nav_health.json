@@ -1,17 +1,17 @@
 {
-  "generated_at_cst": "2026-12-24T10:20:53.019516+08:00",
+  "generated_at_cst": "2026-12-24T10:22:08.203713+08:00",
   "funds": {
     "510300": {
       "expected": 40,
-      "requested_start": "2026-10-29",
+      "requested_start": "2026-12-15",
       "requested_end": "2026-12-23",
       "source_counts": {
-        "eastmoney": 40,
-        "sina": 40
+        "eastmoney": 7,
+        "sina": 7
       },
       "errors": {},
       "conflicts": [],
-      "collected_or_refreshed": 40,
+      "collected_or_refreshed": 7,
       "quality_counts": {
         "official_manager": 0,
         "dual_public": 40,
@@ -22,15 +22,15 @@
     },
     "510310": {
       "expected": 40,
-      "requested_start": "2026-10-29",
+      "requested_start": "2026-12-15",
       "requested_end": "2026-12-23",
       "source_counts": {
-        "eastmoney": 40,
-        "sina": 40
+        "eastmoney": 7,
+        "sina": 7
       },
       "errors": {},
       "conflicts": [],
-      "collected_or_refreshed": 40,
+      "collected_or_refreshed": 7,
       "quality_counts": {
         "official_manager": 0,
         "dual_public": 40,
@@ -41,15 +41,15 @@
     },
     "510330": {
       "expected": 40,
-      "requested_start": "2026-10-29",
+      "requested_start": "2026-12-15",
       "requested_end": "2026-12-23",
       "source_counts": {
-        "eastmoney": 40,
-        "sina": 40
+        "eastmoney": 7,
+        "sina": 7
       },
       "errors": {},
       "conflicts": [],
-      "collected_or_refreshed": 40,
+      "collected_or_refreshed": 7,
       "quality_counts": {
         "official_manager": 0,
         "dual_public": 40,
@@ -80,15 +80,15 @@
     },
     "510050": {
       "expected": 40,
-      "requested_start": "2026-10-29",
+      "requested_start": "2026-12-15",
       "requested_end": "2026-12-23",
       "source_counts": {
-        "eastmoney": 40,
-        "sina": 40
+        "eastmoney": 7,
+        "sina": 7
       },
       "errors": {},
       "conflicts": [],
-      "collected_or_refreshed": 40,
+      "collected_or_refreshed": 7,
       "quality_counts": {
         "official_manager": 0,
         "dual_public": 40,
@@ -99,15 +99,15 @@
     },
     "510180": {
       "expected": 40,
-      "requested_start": "2026-10-29",
+      "requested_start": "2026-12-15",
       "requested_end": "2026-12-23",
       "source_counts": {
-        "eastmoney": 40,
-        "sina": 40
+        "eastmoney": 7,
+        "sina": 7
       },
       "errors": {},
       "conflicts": [],
-      "collected_or_refreshed": 40,
+      "collected_or_refreshed": 7,
       "quality_counts": {
         "official_manager": 0,
         "dual_public": 40,
@@ -118,15 +118,15 @@
     },
     "510500": {
       "expected": 40,
-      "requested_start": "2026-10-29",
+      "requested_start": "2026-12-15",
       "requested_end": "2026-12-23",
       "source_counts": {
-        "eastmoney": 40,
-        "sina": 40
+        "eastmoney": 7,
+        "sina": 7
       },
       "errors": {},
       "conflicts": [],
-      "collected_or_refreshed": 40,
+      "collected_or_refreshed": 7,
       "quality_counts": {
         "official_manager": 0,
         "dual_public": 40,
@@ -137,15 +137,15 @@
     },
     "512100": {
       "expected": 40,
-      "requested_start": "2026-10-29",
+      "requested_start": "2026-12-15",
       "requested_end": "2026-12-23",
       "source_counts": {
-        "eastmoney": 40,
-        "sina": 40
+        "eastmoney": 7,
+        "sina": 7
       },
       "errors": {},
       "conflicts": [],
-      "collected_or_refreshed": 40,
+      "collected_or_refreshed": 7,
       "quality_counts": {
         "official_manager": 0,
         "dual_public": 40,
@@ -156,15 +156,15 @@
     },
     "588080": {
       "expected": 40,
-      "requested_start": "2026-10-29",
+      "requested_start": "2026-12-15",
       "requested_end": "2026-12-23",
       "source_counts": {
-        "eastmoney": 40,
-        "sina": 40
+        "eastmoney": 7,
+        "sina": 7
       },
       "errors": {},
       "conflicts": [],
-      "collected_or_refreshed": 40,
+      "collected_or_refreshed": 7,
       "quality_counts": {
         "official_manager": 0,
         "dual_public": 40,
@@ -176,19 +176,27 @@
   },
   "method": "daily change in cleared shares × same-day per-unit NAV; indicative estimate, not actual cash flow",
   "split_check": "event field + apparent NAV return consistency + large share change guard; official conversion announcements not independently exhaustively checked",
+  "reviewed_cash_distributions": [
+    {
+      "date": "2026-12-02",
+      "code": "510050",
+      "cash_per_unit_cny": "0.052",
+      "official_notice": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-11-25/510050_20261125_6HA6.pdf"
+    }
+  ],
   "latest_clearing_date": "2026-12-23",
   "nav_rows": 378,
-  "provisional_daily_flow_rows": 345,
+  "provisional_daily_flow_rows": 346,
   "flow_complete": {
     "baseline_8": {
       "1": true,
       "5": true,
-      "20": false
+      "20": true
     },
     "expanded_9": {
       "1": true,
       "5": true,
-      "20": false
+      "20": true
     }
   }
 }

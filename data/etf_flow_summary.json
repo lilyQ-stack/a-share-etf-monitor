@@ -1,6 +1,6 @@
 {
   "as_of_clearing_date": "2026-12-23",
-  "generated_at_cst": "2026-12-24T10:20:53.019516+08:00",
+  "generated_at_cst": "2026-12-24T10:22:08.203713+08:00",
   "note": "indicative net creation estimates, not actual cash flow; conversion announcement verification pending",
   "samples": {
     "baseline_8": {
@@ -180,10 +180,10 @@
           }
         },
         "上证50": {
-          "complete": false,
-          "verified_daily_rows": 19,
+          "complete": true,
+          "verified_daily_rows": 20,
           "required_daily_rows": 20,
-          "estimated_net_cny": null,
+          "estimated_net_cny": "4093860600.0000",
           "share_direction": "up",
           "fund_directions": {
             "510050": "up"
@@ -230,10 +230,10 @@
           }
         },
         "all": {
-          "complete": false,
-          "verified_daily_rows": 159,
+          "complete": true,
+          "verified_daily_rows": 160,
           "required_daily_rows": 160,
-          "estimated_net_cny": null,
+          "estimated_net_cny": "133062385400.0000",
           "share_direction": "mixed",
           "fund_directions": {
             "510300": "up",
@@ -430,10 +430,10 @@
           }
         },
         "上证50": {
-          "complete": false,
-          "verified_daily_rows": 19,
+          "complete": true,
+          "verified_daily_rows": 20,
           "required_daily_rows": 20,
-          "estimated_net_cny": null,
+          "estimated_net_cny": "4093860600.0000",
           "share_direction": "up",
           "fund_directions": {
             "510050": "up"
@@ -480,10 +480,10 @@
           }
         },
         "all": {
-          "complete": false,
-          "verified_daily_rows": 179,
+          "complete": true,
+          "verified_daily_rows": 180,
           "required_daily_rows": 180,
-          "estimated_net_cny": null,
+          "estimated_net_cny": "132856685720.0000",
           "share_direction": "mixed",
           "fund_directions": {
             "510300": "up",
