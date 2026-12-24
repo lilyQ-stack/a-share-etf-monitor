@@ -1,0 +1,194 @@
+{
+  "generated_at_cst": "2026-12-24T10:18:28.383806+08:00",
+  "funds": {
+    "510300": {
+      "expected": 40,
+      "requested_start": "2026-10-29",
+      "requested_end": "2026-12-23",
+      "source_counts": {
+        "eastmoney": 40,
+        "sina": 20
+      },
+      "errors": {},
+      "conflicts": [],
+      "collected_or_refreshed": 40,
+      "quality_counts": {
+        "official_manager": 0,
+        "dual_public": 20,
+        "single_public": 20
+      },
+      "latest_expected": "2026-12-23",
+      "latest_verified": "2026-12-23"
+    },
+    "510310": {
+      "expected": 40,
+      "requested_start": "2026-10-29",
+      "requested_end": "2026-12-23",
+      "source_counts": {
+        "eastmoney": 40,
+        "sina": 20
+      },
+      "errors": {},
+      "conflicts": [],
+      "collected_or_refreshed": 40,
+      "quality_counts": {
+        "official_manager": 0,
+        "dual_public": 20,
+        "single_public": 20
+      },
+      "latest_expected": "2026-12-23",
+      "latest_verified": "2026-12-23"
+    },
+    "510330": {
+      "expected": 40,
+      "requested_start": "2026-10-29",
+      "requested_end": "2026-12-23",
+      "source_counts": {
+        "eastmoney": 40,
+        "sina": 20
+      },
+      "errors": {},
+      "conflicts": [],
+      "collected_or_refreshed": 40,
+      "quality_counts": {
+        "official_manager": 0,
+        "dual_public": 20,
+        "single_public": 20
+      },
+      "latest_expected": "2026-12-23",
+      "latest_verified": "2026-12-23"
+    },
+    "159919": {
+      "expected": 58,
+      "requested_start": "2026-09-28",
+      "requested_end": "2026-12-23",
+      "source_counts": {
+        "eastmoney": 58,
+        "sina": 20,
+        "jsfund_official": 58
+      },
+      "errors": {},
+      "conflicts": [],
+      "collected_or_refreshed": 58,
+      "quality_counts": {
+        "official_manager": 58,
+        "dual_public": 0,
+        "single_public": 0
+      },
+      "latest_expected": "2026-12-23",
+      "latest_verified": "2026-12-23"
+    },
+    "510050": {
+      "expected": 40,
+      "requested_start": "2026-10-29",
+      "requested_end": "2026-12-23",
+      "source_counts": {
+        "eastmoney": 40,
+        "sina": 20
+      },
+      "errors": {},
+      "conflicts": [],
+      "collected_or_refreshed": 40,
+      "quality_counts": {
+        "official_manager": 0,
+        "dual_public": 20,
+        "single_public": 20
+      },
+      "latest_expected": "2026-12-23",
+      "latest_verified": "2026-12-23"
+    },
+    "510180": {
+      "expected": 40,
+      "requested_start": "2026-10-29",
+      "requested_end": "2026-12-23",
+      "source_counts": {
+        "eastmoney": 40,
+        "sina": 20
+      },
+      "errors": {},
+      "conflicts": [],
+      "collected_or_refreshed": 40,
+      "quality_counts": {
+        "official_manager": 0,
+        "dual_public": 20,
+        "single_public": 20
+      },
+      "latest_expected": "2026-12-23",
+      "latest_verified": "2026-12-23"
+    },
+    "510500": {
+      "expected": 40,
+      "requested_start": "2026-10-29",
+      "requested_end": "2026-12-23",
+      "source_counts": {
+        "eastmoney": 40,
+        "sina": 20
+      },
+      "errors": {},
+      "conflicts": [],
+      "collected_or_refreshed": 40,
+      "quality_counts": {
+        "official_manager": 0,
+        "dual_public": 20,
+        "single_public": 20
+      },
+      "latest_expected": "2026-12-23",
+      "latest_verified": "2026-12-23"
+    },
+    "512100": {
+      "expected": 40,
+      "requested_start": "2026-10-29",
+      "requested_end": "2026-12-23",
+      "source_counts": {
+        "eastmoney": 40,
+        "sina": 20
+      },
+      "errors": {},
+      "conflicts": [],
+      "collected_or_refreshed": 40,
+      "quality_counts": {
+        "official_manager": 0,
+        "dual_public": 20,
+        "single_public": 20
+      },
+      "latest_expected": "2026-12-23",
+      "latest_verified": "2026-12-23"
+    },
+    "588080": {
+      "expected": 40,
+      "requested_start": "2026-10-29",
+      "requested_end": "2026-12-23",
+      "source_counts": {
+        "eastmoney": 40,
+        "sina": 20
+      },
+      "errors": {},
+      "conflicts": [],
+      "collected_or_refreshed": 40,
+      "quality_counts": {
+        "official_manager": 0,
+        "dual_public": 20,
+        "single_public": 20
+      },
+      "latest_expected": "2026-12-23",
+      "latest_verified": "2026-12-23"
+    }
+  },
+  "method": "daily change in cleared shares × same-day per-unit NAV; indicative estimate, not actual cash flow",
+  "split_check": "event field + apparent NAV return consistency + large share change guard; official conversion announcements not independently exhaustively checked",
+  "latest_clearing_date": "2026-12-23",
+  "nav_rows": 378,
+  "provisional_daily_flow_rows": 189,
+  "flow_complete": {
+    "baseline_8": {
+      "1": true,
+      "5": true,
+      "20": false
+    },
+    "expanded_9": {
+      "1": true,
+      "5": true,
+      "20": false
+    }
+  }
+}

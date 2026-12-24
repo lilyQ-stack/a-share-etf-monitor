@@ -1,0 +1,503 @@
+{
+  "as_of_clearing_date": "2026-12-23",
+  "generated_at_cst": "2026-12-24T10:18:28.383806+08:00",
+  "note": "indicative net creation estimates, not actual cash flow; conversion announcement verification pending",
+  "samples": {
+    "baseline_8": {
+      "1": {
+        "沪深300": {
+          "complete": true,
+          "verified_daily_rows": 3,
+          "required_daily_rows": 3,
+          "estimated_net_cny": "13511172330.0000",
+          "share_direction": "mixed",
+          "fund_directions": {
+            "510300": "down",
+            "510310": "up",
+            "510330": "down"
+          }
+        },
+        "上证50": {
+          "complete": true,
+          "verified_daily_rows": 1,
+          "required_daily_rows": 1,
+          "estimated_net_cny": "478005660.0000",
+          "share_direction": "up",
+          "fund_directions": {
+            "510050": "up"
+          }
+        },
+        "上证180": {
+          "complete": true,
+          "verified_daily_rows": 1,
+          "required_daily_rows": 1,
+          "estimated_net_cny": "-3638300.0000",
+          "share_direction": "down",
+          "fund_directions": {
+            "510180": "down"
+          }
+        },
+        "中证500": {
+          "complete": true,
+          "verified_daily_rows": 1,
+          "required_daily_rows": 1,
+          "estimated_net_cny": "-605830880.0000",
+          "share_direction": "down",
+          "fund_directions": {
+            "510500": "down"
+          }
+        },
+        "中证1000": {
+          "complete": true,
+          "verified_daily_rows": 1,
+          "required_daily_rows": 1,
+          "estimated_net_cny": "-1437718800.0000",
+          "share_direction": "down",
+          "fund_directions": {
+            "512100": "down"
+          }
+        },
+        "科创50": {
+          "complete": true,
+          "verified_daily_rows": 1,
+          "required_daily_rows": 1,
+          "estimated_net_cny": "1009404000.0000",
+          "share_direction": "up",
+          "fund_directions": {
+            "588080": "up"
+          }
+        },
+        "all": {
+          "complete": true,
+          "verified_daily_rows": 8,
+          "required_daily_rows": 8,
+          "estimated_net_cny": "12951394010.0000",
+          "share_direction": "mixed",
+          "fund_directions": {
+            "510300": "down",
+            "510310": "up",
+            "510330": "down",
+            "510050": "up",
+            "510180": "down",
+            "510500": "down",
+            "512100": "down",
+            "588080": "up"
+          }
+        }
+      },
+      "5": {
+        "沪深300": {
+          "complete": true,
+          "verified_daily_rows": 15,
+          "required_daily_rows": 15,
+          "estimated_net_cny": "42702520590.0000",
+          "share_direction": "mixed",
+          "fund_directions": {
+            "510300": "up",
+            "510310": "up",
+            "510330": "down"
+          }
+        },
+        "上证50": {
+          "complete": true,
+          "verified_daily_rows": 5,
+          "required_daily_rows": 5,
+          "estimated_net_cny": "5314473270.0000",
+          "share_direction": "up",
+          "fund_directions": {
+            "510050": "up"
+          }
+        },
+        "上证180": {
+          "complete": true,
+          "verified_daily_rows": 5,
+          "required_daily_rows": 5,
+          "estimated_net_cny": "-18286450.0000",
+          "share_direction": "down",
+          "fund_directions": {
+            "510180": "down"
+          }
+        },
+        "中证500": {
+          "complete": true,
+          "verified_daily_rows": 5,
+          "required_daily_rows": 5,
+          "estimated_net_cny": "-1894123480.0000",
+          "share_direction": "down",
+          "fund_directions": {
+            "510500": "down"
+          }
+        },
+        "中证1000": {
+          "complete": true,
+          "verified_daily_rows": 5,
+          "required_daily_rows": 5,
+          "estimated_net_cny": "-3890043200.0000",
+          "share_direction": "down",
+          "fund_directions": {
+            "512100": "down"
+          }
+        },
+        "科创50": {
+          "complete": true,
+          "verified_daily_rows": 5,
+          "required_daily_rows": 5,
+          "estimated_net_cny": "9224758200.0000",
+          "share_direction": "up",
+          "fund_directions": {
+            "588080": "up"
+          }
+        },
+        "all": {
+          "complete": true,
+          "verified_daily_rows": 40,
+          "required_daily_rows": 40,
+          "estimated_net_cny": "51439298930.0000",
+          "share_direction": "mixed",
+          "fund_directions": {
+            "510300": "up",
+            "510310": "up",
+            "510330": "down",
+            "510050": "up",
+            "510180": "down",
+            "510500": "down",
+            "512100": "down",
+            "588080": "up"
+          }
+        }
+      },
+      "20": {
+        "沪深300": {
+          "complete": false,
+          "verified_daily_rows": 57,
+          "required_daily_rows": 60,
+          "estimated_net_cny": null,
+          "share_direction": "mixed",
+          "fund_directions": {
+            "510300": "up",
+            "510310": "up",
+            "510330": "down"
+          }
+        },
+        "上证50": {
+          "complete": false,
+          "verified_daily_rows": 18,
+          "required_daily_rows": 20,
+          "estimated_net_cny": null,
+          "share_direction": "up",
+          "fund_directions": {
+            "510050": "up"
+          }
+        },
+        "上证180": {
+          "complete": false,
+          "verified_daily_rows": 19,
+          "required_daily_rows": 20,
+          "estimated_net_cny": null,
+          "share_direction": "up",
+          "fund_directions": {
+            "510180": "up"
+          }
+        },
+        "中证500": {
+          "complete": false,
+          "verified_daily_rows": 19,
+          "required_daily_rows": 20,
+          "estimated_net_cny": null,
+          "share_direction": "up",
+          "fund_directions": {
+            "510500": "up"
+          }
+        },
+        "中证1000": {
+          "complete": false,
+          "verified_daily_rows": 19,
+          "required_daily_rows": 20,
+          "estimated_net_cny": null,
+          "share_direction": "up",
+          "fund_directions": {
+            "512100": "up"
+          }
+        },
+        "科创50": {
+          "complete": false,
+          "verified_daily_rows": 19,
+          "required_daily_rows": 20,
+          "estimated_net_cny": null,
+          "share_direction": "up",
+          "fund_directions": {
+            "588080": "up"
+          }
+        },
+        "all": {
+          "complete": false,
+          "verified_daily_rows": 151,
+          "required_daily_rows": 160,
+          "estimated_net_cny": null,
+          "share_direction": "mixed",
+          "fund_directions": {
+            "510300": "up",
+            "510310": "up",
+            "510330": "down",
+            "510050": "up",
+            "510180": "up",
+            "510500": "up",
+            "512100": "up",
+            "588080": "up"
+          }
+        }
+      }
+    },
+    "expanded_9": {
+      "1": {
+        "沪深300": {
+          "complete": true,
+          "verified_daily_rows": 4,
+          "required_daily_rows": 4,
+          "estimated_net_cny": "13353088950.0000",
+          "share_direction": "mixed",
+          "fund_directions": {
+            "510300": "down",
+            "510310": "up",
+            "510330": "down",
+            "159919": "down"
+          }
+        },
+        "上证50": {
+          "complete": true,
+          "verified_daily_rows": 1,
+          "required_daily_rows": 1,
+          "estimated_net_cny": "478005660.0000",
+          "share_direction": "up",
+          "fund_directions": {
+            "510050": "up"
+          }
+        },
+        "上证180": {
+          "complete": true,
+          "verified_daily_rows": 1,
+          "required_daily_rows": 1,
+          "estimated_net_cny": "-3638300.0000",
+          "share_direction": "down",
+          "fund_directions": {
+            "510180": "down"
+          }
+        },
+        "中证500": {
+          "complete": true,
+          "verified_daily_rows": 1,
+          "required_daily_rows": 1,
+          "estimated_net_cny": "-605830880.0000",
+          "share_direction": "down",
+          "fund_directions": {
+            "510500": "down"
+          }
+        },
+        "中证1000": {
+          "complete": true,
+          "verified_daily_rows": 1,
+          "required_daily_rows": 1,
+          "estimated_net_cny": "-1437718800.0000",
+          "share_direction": "down",
+          "fund_directions": {
+            "512100": "down"
+          }
+        },
+        "科创50": {
+          "complete": true,
+          "verified_daily_rows": 1,
+          "required_daily_rows": 1,
+          "estimated_net_cny": "1009404000.0000",
+          "share_direction": "up",
+          "fund_directions": {
+            "588080": "up"
+          }
+        },
+        "all": {
+          "complete": true,
+          "verified_daily_rows": 9,
+          "required_daily_rows": 9,
+          "estimated_net_cny": "12793310630.0000",
+          "share_direction": "mixed",
+          "fund_directions": {
+            "510300": "down",
+            "510310": "up",
+            "510330": "down",
+            "159919": "down",
+            "510050": "up",
+            "510180": "down",
+            "510500": "down",
+            "512100": "down",
+            "588080": "up"
+          }
+        }
+      },
+      "5": {
+        "沪深300": {
+          "complete": true,
+          "verified_daily_rows": 20,
+          "required_daily_rows": 20,
+          "estimated_net_cny": "42491450880.0000",
+          "share_direction": "mixed",
+          "fund_directions": {
+            "510300": "up",
+            "510310": "up",
+            "510330": "down",
+            "159919": "down"
+          }
+        },
+        "上证50": {
+          "complete": true,
+          "verified_daily_rows": 5,
+          "required_daily_rows": 5,
+          "estimated_net_cny": "5314473270.0000",
+          "share_direction": "up",
+          "fund_directions": {
+            "510050": "up"
+          }
+        },
+        "上证180": {
+          "complete": true,
+          "verified_daily_rows": 5,
+          "required_daily_rows": 5,
+          "estimated_net_cny": "-18286450.0000",
+          "share_direction": "down",
+          "fund_directions": {
+            "510180": "down"
+          }
+        },
+        "中证500": {
+          "complete": true,
+          "verified_daily_rows": 5,
+          "required_daily_rows": 5,
+          "estimated_net_cny": "-1894123480.0000",
+          "share_direction": "down",
+          "fund_directions": {
+            "510500": "down"
+          }
+        },
+        "中证1000": {
+          "complete": true,
+          "verified_daily_rows": 5,
+          "required_daily_rows": 5,
+          "estimated_net_cny": "-3890043200.0000",
+          "share_direction": "down",
+          "fund_directions": {
+            "512100": "down"
+          }
+        },
+        "科创50": {
+          "complete": true,
+          "verified_daily_rows": 5,
+          "required_daily_rows": 5,
+          "estimated_net_cny": "9224758200.0000",
+          "share_direction": "up",
+          "fund_directions": {
+            "588080": "up"
+          }
+        },
+        "all": {
+          "complete": true,
+          "verified_daily_rows": 45,
+          "required_daily_rows": 45,
+          "estimated_net_cny": "51228229220.0000",
+          "share_direction": "mixed",
+          "fund_directions": {
+            "510300": "up",
+            "510310": "up",
+            "510330": "down",
+            "159919": "down",
+            "510050": "up",
+            "510180": "down",
+            "510500": "down",
+            "512100": "down",
+            "588080": "up"
+          }
+        }
+      },
+      "20": {
+        "沪深300": {
+          "complete": false,
+          "verified_daily_rows": 77,
+          "required_daily_rows": 80,
+          "estimated_net_cny": null,
+          "share_direction": "mixed",
+          "fund_directions": {
+            "510300": "up",
+            "510310": "up",
+            "510330": "down",
+            "159919": "down"
+          }
+        },
+        "上证50": {
+          "complete": false,
+          "verified_daily_rows": 18,
+          "required_daily_rows": 20,
+          "estimated_net_cny": null,
+          "share_direction": "up",
+          "fund_directions": {
+            "510050": "up"
+          }
+        },
+        "上证180": {
+          "complete": false,
+          "verified_daily_rows": 19,
+          "required_daily_rows": 20,
+          "estimated_net_cny": null,
+          "share_direction": "up",
+          "fund_directions": {
+            "510180": "up"
+          }
+        },
+        "中证500": {
+          "complete": false,
+          "verified_daily_rows": 19,
+          "required_daily_rows": 20,
+          "estimated_net_cny": null,
+          "share_direction": "up",
+          "fund_directions": {
+            "510500": "up"
+          }
+        },
+        "中证1000": {
+          "complete": false,
+          "verified_daily_rows": 19,
+          "required_daily_rows": 20,
+          "estimated_net_cny": null,
+          "share_direction": "up",
+          "fund_directions": {
+            "512100": "up"
+          }
+        },
+        "科创50": {
+          "complete": false,
+          "verified_daily_rows": 19,
+          "required_daily_rows": 20,
+          "estimated_net_cny": null,
+          "share_direction": "up",
+          "fund_directions": {
+            "588080": "up"
+          }
+        },
+        "all": {
+          "complete": false,
+          "verified_daily_rows": 171,
+          "required_daily_rows": 180,
+          "estimated_net_cny": null,
+          "share_direction": "mixed",
+          "fund_directions": {
+            "510300": "up",
+            "510310": "up",
+            "510330": "down",
+            "159919": "down",
+            "510050": "up",
+            "510180": "up",
+            "510500": "up",
+            "512100": "up",
+            "588080": "up"
+          }
+        }
+      }
+    }
+  }
+}
