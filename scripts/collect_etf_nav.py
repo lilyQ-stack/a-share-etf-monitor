@@ -91,25 +91,28 @@ def parse_html(r,source):
     if not out: raise ValueError("NAV table not found")
     return soup,out
 def sina(code,start,end):
+    # Public historical-table pagination API, inspected in actual returned HTML source.
+    endpoint="https://stock.finance.sina.com.cn/fundInfo/api/openapi.php/CaihuiFundInfoService.getNav"
     merged={}
-    # First page is the published history table; follow actual next-page link where available.
-    url=SINA; params={"symbol":code}
-    for i in range(1,12):
-        r=get(url,f"{code}_sina_{i}.html",params)
-        soup,out=parse_html(r,r.url)
-        if code not in soup.get_text(" ",strip=True): raise ValueError("fund identity not found")
-        old=len(merged)
-        for d,v in out.items():
-            if d in merged and merged[d]["nav"]!=v["nav"]: raise ValueError("Sina conflicting NAV")
-            merged[d]=v
-        if min(out)<=start or len(merged)==old: break
-        next_link=next((a.get("href") for a in soup.select("a[href]") if "下一页" in a.get_text(strip=True) and a.get("href","").startswith(("/", "http", "?"))),None)
-        if next_link:
-            url=urljoin(r.url,next_link);params=None
-        else:
-            # Verify page actually changes; if query unsupported, stop rather than duplicate data.
-            url=SINA;params={"symbol":code,"page":i+1}
-    return {d:v for d,v in merged.items() if start<=d<=end}
+    r=get(SINA,f"{code}_sina_1.html",{"symbol":code})
+    soup,out=parse_html(r,r.url)
+    if code not in soup.get_text(" ",strip=True): raise ValueError("fund identity not found")
+    for d,v in out.items():
+        if start<=d<=end: merged[d]=v
+    if min(out)<=start: return merged
+    for i in range(1,16):
+        resp=get(endpoint,f"{code}_sina_api_{i}.json",{"symbol":code,"datefrom":start,"dateto":end,"page":i},{"Referer":r.url})
+        info=resp.json()["result"]["data"]; rows=info["data"] or []
+        if not rows: break
+        for row in rows:
+            d=date(str(row.get("fbrq",""))[:10])
+            v=num(row.get("jjjz"))
+            if not d or v is None or v<=0: raise ValueError("invalid Sina API row")
+            if not start<=d<=end: continue
+            if d in merged and merged[d]["nav"]!=v: raise ValueError("Sina page and API disagree "+d)
+            if d not in merged: insert(merged,d,v,None,"",resp.url)
+        if i*20>=int(info.get("total_num") or 0): break
+    return merged
 def jsfund(code,start,end):
     r=get(JS,f"{code}_official.html",{"FundCode":code,"SiteID":"1"})
     soup,out=parse_html(r,r.url)
@@ -127,7 +130,8 @@ def main():
             if not date(d) or val is None or val<=0 or (d,c) in shares: raise ValueError("invalid or duplicate clearing shares")
             shares[d,c]=val
     if not shares: raise ValueError("no shares files")
-    days=sorted({d for d,c in shares if c in BASE})
+    first_sse=min(d for d,c in shares if c in BASE)
+    days=sorted({d for d,c in shares if d>=first_sse})
     nav_path=DATA/"etf_nav.csv"
     existing={(r["date"],r["code"]):r for r in read_csv(nav_path)}
     navs=dict(existing)
@@ -135,7 +139,7 @@ def main():
     for code in CODES:
         target=sorted(d for d,c in shares if c==code)
         if not target: continue
-        missing=[d for d in target if (d,code) not in existing]
+        missing=[d for d in target if (d,code) not in existing or existing[d,code]["verification"] not in ("official_manager","dual_public")]
         start=min([target[max(0,len(target)-7)]]+missing);end=target[-1]
         sources={}; errors={}
         for source,func in [("eastmoney",eastmoney),("sina",sina)]+([("jsfund_official",jsfund)] if code=="159919" else []):
