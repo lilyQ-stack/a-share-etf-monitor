@@ -77,9 +77,17 @@ def fetch(now, raw):
         params = {"SHOWTYPE":"JSON","CATALOGID":"scsj_fund_jjgm","TABKEY":"tab1",
                   "txtDm":CODE,"txtStart":first.isoformat(),"txtEnd":last.isoformat(),
                   "jjlb":"ETF","tab1PAGENO":str(num)}
-        response = session.get(URL, params=params, timeout=30)
-        response.raise_for_status()  # TLS verification stays enabled.
-        obj = response.json()
+        for attempt in range(3):
+            try:
+                response = session.get(URL, params=params, timeout=30)
+                response.raise_for_status()  # TLS verification stays enabled.
+                obj = response.json()
+                break
+            except (requests.exceptions.ConnectionError, requests.exceptions.Timeout) as exc:
+                if attempt == 2:
+                    raise
+                print(f"SZSE connection attempt {attempt+1} failed: {type(exc).__name__}; retrying")
+                time.sleep(2 ** (attempt+1))
         raw.append({"request_url":response.url,"response":obj})
         rows, pages, count = parse_block(obj,first,last,num,now)
         if expected is None:
