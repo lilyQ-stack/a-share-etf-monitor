@@ -1,6 +1,6 @@
 {
-  "as_of_clearing_date": "2026-12-23",
-  "generated_at_cst": "2026-12-24T10:22:08.203713+08:00",
+  "as_of_clearing_date": "2026-12-24",
+  "generated_at_cst": "2026-12-25T11:27:29.108367+08:00",
   "note": "indicative net creation estimates, not actual cash flow; conversion announcement verification pending",
   "samples": {
     "baseline_8": {
@@ -9,10 +9,10 @@
           "complete": true,
           "verified_daily_rows": 3,
           "required_daily_rows": 3,
-          "estimated_net_cny": "13511172330.0000",
+          "estimated_net_cny": "3117001770.0000",
           "share_direction": "mixed",
           "fund_directions": {
-            "510300": "down",
+            "510300": "up",
             "510310": "up",
             "510330": "down"
           }
@@ -21,17 +21,17 @@
           "complete": true,
           "verified_daily_rows": 1,
           "required_daily_rows": 1,
-          "estimated_net_cny": "478005660.0000",
-          "share_direction": "up",
+          "estimated_net_cny": "-125005860.0000",
+          "share_direction": "down",
           "fund_directions": {
-            "510050": "up"
+            "510050": "down"
           }
         },
         "上证180": {
           "complete": true,
           "verified_daily_rows": 1,
           "required_daily_rows": 1,
-          "estimated_net_cny": "-3638300.0000",
+          "estimated_net_cny": "-5455650.0000",
           "share_direction": "down",
           "fund_directions": {
             "510180": "down"
@@ -41,7 +41,7 @@
           "complete": true,
           "verified_daily_rows": 1,
           "required_daily_rows": 1,
-          "estimated_net_cny": "-605830880.0000",
+          "estimated_net_cny": "-712433280.0000",
           "share_direction": "down",
           "fund_directions": {
             "510500": "down"
@@ -51,7 +51,7 @@
           "complete": true,
           "verified_daily_rows": 1,
           "required_daily_rows": 1,
-          "estimated_net_cny": "-1437718800.0000",
+          "estimated_net_cny": "-1321009200.0000",
           "share_direction": "down",
           "fund_directions": {
             "512100": "down"
@@ -61,7 +61,7 @@
           "complete": true,
           "verified_daily_rows": 1,
           "required_daily_rows": 1,
-          "estimated_net_cny": "1009404000.0000",
+          "estimated_net_cny": "7506068700.0000",
           "share_direction": "up",
           "fund_directions": {
             "588080": "up"
@@ -71,13 +71,13 @@
           "complete": true,
           "verified_daily_rows": 8,
           "required_daily_rows": 8,
-          "estimated_net_cny": "12951394010.0000",
+          "estimated_net_cny": "8459166480.0000",
           "share_direction": "mixed",
           "fund_directions": {
-            "510300": "down",
+            "510300": "up",
             "510310": "up",
             "510330": "down",
-            "510050": "up",
+            "510050": "down",
             "510180": "down",
             "510500": "down",
             "512100": "down",
@@ -90,7 +90,7 @@
           "complete": true,
           "verified_daily_rows": 15,
           "required_daily_rows": 15,
-          "estimated_net_cny": "42702520590.0000",
+          "estimated_net_cny": "43121527830.0000",
           "share_direction": "mixed",
           "fund_directions": {
             "510300": "up",
@@ -102,7 +102,7 @@
           "complete": true,
           "verified_daily_rows": 5,
           "required_daily_rows": 5,
-          "estimated_net_cny": "5314473270.0000",
+          "estimated_net_cny": "5279018760.0000",
           "share_direction": "up",
           "fund_directions": {
             "510050": "up"
@@ -112,7 +112,7 @@
           "complete": true,
           "verified_daily_rows": 5,
           "required_daily_rows": 5,
-          "estimated_net_cny": "-18286450.0000",
+          "estimated_net_cny": "-21910700.0000",
           "share_direction": "down",
           "fund_directions": {
             "510180": "down"
@@ -122,7 +122,7 @@
           "complete": true,
           "verified_daily_rows": 5,
           "required_daily_rows": 5,
-          "estimated_net_cny": "-1894123480.0000",
+          "estimated_net_cny": "-2261869560.0000",
           "share_direction": "down",
           "fund_directions": {
             "510500": "down"
@@ -132,7 +132,7 @@
           "complete": true,
           "verified_daily_rows": 5,
           "required_daily_rows": 5,
-          "estimated_net_cny": "-3890043200.0000",
+          "estimated_net_cny": "-4386142000.0000",
           "share_direction": "down",
           "fund_directions": {
             "512100": "down"
@@ -142,7 +142,7 @@
           "complete": true,
           "verified_daily_rows": 5,
           "required_daily_rows": 5,
-          "estimated_net_cny": "9224758200.0000",
+          "estimated_net_cny": "13413088500.0000",
           "share_direction": "up",
           "fund_directions": {
             "588080": "up"
@@ -152,7 +152,7 @@
           "complete": true,
           "verified_daily_rows": 40,
           "required_daily_rows": 40,
-          "estimated_net_cny": "51439298930.0000",
+          "estimated_net_cny": "55143712830.0000",
           "share_direction": "mixed",
           "fund_directions": {
             "510300": "up",
@@ -171,7 +171,7 @@
           "complete": true,
           "verified_daily_rows": 60,
           "required_daily_rows": 60,
-          "estimated_net_cny": "70836028740.0000",
+          "estimated_net_cny": "71141619870.0000",
           "share_direction": "mixed",
           "fund_directions": {
             "510300": "up",
@@ -183,7 +183,7 @@
           "complete": true,
           "verified_daily_rows": 20,
           "required_daily_rows": 20,
-          "estimated_net_cny": "4093860600.0000",
+          "estimated_net_cny": "3881002140.0000",
           "share_direction": "up",
           "fund_directions": {
             "510050": "up"
@@ -193,17 +193,17 @@
           "complete": true,
           "verified_daily_rows": 20,
           "required_daily_rows": 20,
-          "estimated_net_cny": "15790800.0000",
-          "share_direction": "up",
+          "estimated_net_cny": "-16507350.0000",
+          "share_direction": "down",
           "fund_directions": {
-            "510180": "up"
+            "510180": "down"
           }
         },
         "中证500": {
           "complete": true,
           "verified_daily_rows": 20,
           "required_daily_rows": 20,
-          "estimated_net_cny": "5191192160.0000",
+          "estimated_net_cny": "4382098920.0000",
           "share_direction": "up",
           "fund_directions": {
             "510500": "up"
@@ -213,7 +213,7 @@
           "complete": true,
           "verified_daily_rows": 20,
           "required_daily_rows": 20,
-          "estimated_net_cny": "13266979800.0000",
+          "estimated_net_cny": "7604049600.0000",
           "share_direction": "up",
           "fund_directions": {
             "512100": "up"
@@ -223,7 +223,7 @@
           "complete": true,
           "verified_daily_rows": 20,
           "required_daily_rows": 20,
-          "estimated_net_cny": "39658533300.0000",
+          "estimated_net_cny": "47027916000.0000",
           "share_direction": "up",
           "fund_directions": {
             "588080": "up"
@@ -233,14 +233,14 @@
           "complete": true,
           "verified_daily_rows": 160,
           "required_daily_rows": 160,
-          "estimated_net_cny": "133062385400.0000",
+          "estimated_net_cny": "134020179180.0000",
           "share_direction": "mixed",
           "fund_directions": {
             "510300": "up",
             "510310": "up",
             "510330": "down",
             "510050": "up",
-            "510180": "up",
+            "510180": "down",
             "510500": "up",
             "512100": "up",
             "588080": "up"
@@ -254,30 +254,30 @@
           "complete": true,
           "verified_daily_rows": 4,
           "required_daily_rows": 4,
-          "estimated_net_cny": "13353088950.0000",
+          "estimated_net_cny": "3117001770.0000",
           "share_direction": "mixed",
           "fund_directions": {
-            "510300": "down",
+            "510300": "up",
             "510310": "up",
             "510330": "down",
-            "159919": "down"
+            "159919": "flat"
           }
         },
         "上证50": {
           "complete": true,
           "verified_daily_rows": 1,
           "required_daily_rows": 1,
-          "estimated_net_cny": "478005660.0000",
-          "share_direction": "up",
+          "estimated_net_cny": "-125005860.0000",
+          "share_direction": "down",
           "fund_directions": {
-            "510050": "up"
+            "510050": "down"
           }
         },
         "上证180": {
           "complete": true,
           "verified_daily_rows": 1,
           "required_daily_rows": 1,
-          "estimated_net_cny": "-3638300.0000",
+          "estimated_net_cny": "-5455650.0000",
           "share_direction": "down",
           "fund_directions": {
             "510180": "down"
@@ -287,7 +287,7 @@
           "complete": true,
           "verified_daily_rows": 1,
           "required_daily_rows": 1,
-          "estimated_net_cny": "-605830880.0000",
+          "estimated_net_cny": "-712433280.0000",
           "share_direction": "down",
           "fund_directions": {
             "510500": "down"
@@ -297,7 +297,7 @@
           "complete": true,
           "verified_daily_rows": 1,
           "required_daily_rows": 1,
-          "estimated_net_cny": "-1437718800.0000",
+          "estimated_net_cny": "-1321009200.0000",
           "share_direction": "down",
           "fund_directions": {
             "512100": "down"
@@ -307,7 +307,7 @@
           "complete": true,
           "verified_daily_rows": 1,
           "required_daily_rows": 1,
-          "estimated_net_cny": "1009404000.0000",
+          "estimated_net_cny": "7506068700.0000",
           "share_direction": "up",
           "fund_directions": {
             "588080": "up"
@@ -317,14 +317,14 @@
           "complete": true,
           "verified_daily_rows": 9,
           "required_daily_rows": 9,
-          "estimated_net_cny": "12793310630.0000",
+          "estimated_net_cny": "8459166480.0000",
           "share_direction": "mixed",
           "fund_directions": {
-            "510300": "down",
+            "510300": "up",
             "510310": "up",
             "510330": "down",
-            "159919": "down",
-            "510050": "up",
+            "159919": "flat",
+            "510050": "down",
             "510180": "down",
             "510500": "down",
             "512100": "down",
@@ -337,7 +337,7 @@
           "complete": true,
           "verified_daily_rows": 20,
           "required_daily_rows": 20,
-          "estimated_net_cny": "42491450880.0000",
+          "estimated_net_cny": "42898993380.0000",
           "share_direction": "mixed",
           "fund_directions": {
             "510300": "up",
@@ -350,7 +350,7 @@
           "complete": true,
           "verified_daily_rows": 5,
           "required_daily_rows": 5,
-          "estimated_net_cny": "5314473270.0000",
+          "estimated_net_cny": "5279018760.0000",
           "share_direction": "up",
           "fund_directions": {
             "510050": "up"
@@ -360,7 +360,7 @@
           "complete": true,
           "verified_daily_rows": 5,
           "required_daily_rows": 5,
-          "estimated_net_cny": "-18286450.0000",
+          "estimated_net_cny": "-21910700.0000",
           "share_direction": "down",
           "fund_directions": {
             "510180": "down"
@@ -370,7 +370,7 @@
           "complete": true,
           "verified_daily_rows": 5,
           "required_daily_rows": 5,
-          "estimated_net_cny": "-1894123480.0000",
+          "estimated_net_cny": "-2261869560.0000",
           "share_direction": "down",
           "fund_directions": {
             "510500": "down"
@@ -380,7 +380,7 @@
           "complete": true,
           "verified_daily_rows": 5,
           "required_daily_rows": 5,
-          "estimated_net_cny": "-3890043200.0000",
+          "estimated_net_cny": "-4386142000.0000",
           "share_direction": "down",
           "fund_directions": {
             "512100": "down"
@@ -390,7 +390,7 @@
           "complete": true,
           "verified_daily_rows": 5,
           "required_daily_rows": 5,
-          "estimated_net_cny": "9224758200.0000",
+          "estimated_net_cny": "13413088500.0000",
           "share_direction": "up",
           "fund_directions": {
             "588080": "up"
@@ -400,7 +400,7 @@
           "complete": true,
           "verified_daily_rows": 45,
           "required_daily_rows": 45,
-          "estimated_net_cny": "51228229220.0000",
+          "estimated_net_cny": "54921178380.0000",
           "share_direction": "mixed",
           "fund_directions": {
             "510300": "up",
@@ -420,7 +420,7 @@
           "complete": true,
           "verified_daily_rows": 80,
           "required_daily_rows": 80,
-          "estimated_net_cny": "70630329060.0000",
+          "estimated_net_cny": "70935920190.0000",
           "share_direction": "mixed",
           "fund_directions": {
             "510300": "up",
@@ -433,7 +433,7 @@
           "complete": true,
           "verified_daily_rows": 20,
           "required_daily_rows": 20,
-          "estimated_net_cny": "4093860600.0000",
+          "estimated_net_cny": "3881002140.0000",
           "share_direction": "up",
           "fund_directions": {
             "510050": "up"
@@ -443,17 +443,17 @@
           "complete": true,
           "verified_daily_rows": 20,
           "required_daily_rows": 20,
-          "estimated_net_cny": "15790800.0000",
-          "share_direction": "up",
+          "estimated_net_cny": "-16507350.0000",
+          "share_direction": "down",
           "fund_directions": {
-            "510180": "up"
+            "510180": "down"
           }
         },
         "中证500": {
           "complete": true,
           "verified_daily_rows": 20,
           "required_daily_rows": 20,
-          "estimated_net_cny": "5191192160.0000",
+          "estimated_net_cny": "4382098920.0000",
           "share_direction": "up",
           "fund_directions": {
             "510500": "up"
@@ -463,7 +463,7 @@
           "complete": true,
           "verified_daily_rows": 20,
           "required_daily_rows": 20,
-          "estimated_net_cny": "13266979800.0000",
+          "estimated_net_cny": "7604049600.0000",
           "share_direction": "up",
           "fund_directions": {
             "512100": "up"
@@ -473,7 +473,7 @@
           "complete": true,
           "verified_daily_rows": 20,
           "required_daily_rows": 20,
-          "estimated_net_cny": "39658533300.0000",
+          "estimated_net_cny": "47027916000.0000",
           "share_direction": "up",
           "fund_directions": {
             "588080": "up"
@@ -483,7 +483,7 @@
           "complete": true,
           "verified_daily_rows": 180,
           "required_daily_rows": 180,
-          "estimated_net_cny": "132856685720.0000",
+          "estimated_net_cny": "133814479500.0000",
           "share_direction": "mixed",
           "fund_directions": {
             "510300": "up",
@@ -491,7 +491,7 @@
             "510330": "down",
             "159919": "down",
             "510050": "up",
-            "510180": "up",
+            "510180": "down",
             "510500": "up",
             "512100": "up",
             "588080": "up"

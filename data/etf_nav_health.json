@@ -1,10 +1,10 @@
 {
-  "generated_at_cst": "2026-12-24T10:22:08.203713+08:00",
+  "generated_at_cst": "2026-12-25T11:27:29.108367+08:00",
   "funds": {
     "510300": {
-      "expected": 40,
-      "requested_start": "2026-12-15",
-      "requested_end": "2026-12-23",
+      "expected": 41,
+      "requested_start": "2026-12-16",
+      "requested_end": "2026-12-24",
       "source_counts": {
         "eastmoney": 7,
         "sina": 7
@@ -14,16 +14,16 @@
       "collected_or_refreshed": 7,
       "quality_counts": {
         "official_manager": 0,
-        "dual_public": 40,
+        "dual_public": 41,
         "single_public": 0
       },
-      "latest_expected": "2026-12-23",
-      "latest_verified": "2026-12-23"
+      "latest_expected": "2026-12-24",
+      "latest_verified": "2026-12-24"
     },
     "510310": {
-      "expected": 40,
-      "requested_start": "2026-12-15",
-      "requested_end": "2026-12-23",
+      "expected": 41,
+      "requested_start": "2026-12-16",
+      "requested_end": "2026-12-24",
       "source_counts": {
         "eastmoney": 7,
         "sina": 7
@@ -33,16 +33,16 @@
       "collected_or_refreshed": 7,
       "quality_counts": {
         "official_manager": 0,
-        "dual_public": 40,
+        "dual_public": 41,
         "single_public": 0
       },
-      "latest_expected": "2026-12-23",
-      "latest_verified": "2026-12-23"
+      "latest_expected": "2026-12-24",
+      "latest_verified": "2026-12-24"
     },
     "510330": {
-      "expected": 40,
-      "requested_start": "2026-12-15",
-      "requested_end": "2026-12-23",
+      "expected": 41,
+      "requested_start": "2026-12-16",
+      "requested_end": "2026-12-24",
       "source_counts": {
         "eastmoney": 7,
         "sina": 7
@@ -52,16 +52,16 @@
       "collected_or_refreshed": 7,
       "quality_counts": {
         "official_manager": 0,
-        "dual_public": 40,
+        "dual_public": 41,
         "single_public": 0
       },
-      "latest_expected": "2026-12-23",
-      "latest_verified": "2026-12-23"
+      "latest_expected": "2026-12-24",
+      "latest_verified": "2026-12-24"
     },
     "159919": {
-      "expected": 58,
-      "requested_start": "2026-12-15",
-      "requested_end": "2026-12-23",
+      "expected": 59,
+      "requested_start": "2026-12-16",
+      "requested_end": "2026-12-24",
       "source_counts": {
         "eastmoney": 7,
         "sina": 7,
@@ -71,17 +71,17 @@
       "conflicts": [],
       "collected_or_refreshed": 7,
       "quality_counts": {
-        "official_manager": 58,
+        "official_manager": 59,
         "dual_public": 0,
         "single_public": 0
       },
-      "latest_expected": "2026-12-23",
-      "latest_verified": "2026-12-23"
+      "latest_expected": "2026-12-24",
+      "latest_verified": "2026-12-24"
     },
     "510050": {
-      "expected": 40,
-      "requested_start": "2026-12-15",
-      "requested_end": "2026-12-23",
+      "expected": 41,
+      "requested_start": "2026-12-16",
+      "requested_end": "2026-12-24",
       "source_counts": {
         "eastmoney": 7,
         "sina": 7
@@ -91,16 +91,16 @@
       "collected_or_refreshed": 7,
       "quality_counts": {
         "official_manager": 0,
-        "dual_public": 40,
+        "dual_public": 41,
         "single_public": 0
       },
-      "latest_expected": "2026-12-23",
-      "latest_verified": "2026-12-23"
+      "latest_expected": "2026-12-24",
+      "latest_verified": "2026-12-24"
     },
     "510180": {
-      "expected": 40,
-      "requested_start": "2026-12-15",
-      "requested_end": "2026-12-23",
+      "expected": 41,
+      "requested_start": "2026-12-16",
+      "requested_end": "2026-12-24",
       "source_counts": {
         "eastmoney": 7,
         "sina": 7
@@ -110,16 +110,16 @@
       "collected_or_refreshed": 7,
       "quality_counts": {
         "official_manager": 0,
-        "dual_public": 40,
+        "dual_public": 41,
         "single_public": 0
       },
-      "latest_expected": "2026-12-23",
-      "latest_verified": "2026-12-23"
+      "latest_expected": "2026-12-24",
+      "latest_verified": "2026-12-24"
     },
     "510500": {
-      "expected": 40,
-      "requested_start": "2026-12-15",
-      "requested_end": "2026-12-23",
+      "expected": 41,
+      "requested_start": "2026-12-16",
+      "requested_end": "2026-12-24",
       "source_counts": {
         "eastmoney": 7,
         "sina": 7
@@ -129,16 +129,16 @@
       "collected_or_refreshed": 7,
       "quality_counts": {
         "official_manager": 0,
-        "dual_public": 40,
+        "dual_public": 41,
         "single_public": 0
       },
-      "latest_expected": "2026-12-23",
-      "latest_verified": "2026-12-23"
+      "latest_expected": "2026-12-24",
+      "latest_verified": "2026-12-24"
     },
     "512100": {
-      "expected": 40,
-      "requested_start": "2026-12-15",
-      "requested_end": "2026-12-23",
+      "expected": 41,
+      "requested_start": "2026-12-16",
+      "requested_end": "2026-12-24",
       "source_counts": {
         "eastmoney": 7,
         "sina": 7
@@ -148,16 +148,16 @@
       "collected_or_refreshed": 7,
       "quality_counts": {
         "official_manager": 0,
-        "dual_public": 40,
+        "dual_public": 41,
         "single_public": 0
       },
-      "latest_expected": "2026-12-23",
-      "latest_verified": "2026-12-23"
+      "latest_expected": "2026-12-24",
+      "latest_verified": "2026-12-24"
     },
     "588080": {
-      "expected": 40,
-      "requested_start": "2026-12-15",
-      "requested_end": "2026-12-23",
+      "expected": 41,
+      "requested_start": "2026-12-16",
+      "requested_end": "2026-12-24",
       "source_counts": {
         "eastmoney": 7,
         "sina": 7
@@ -167,11 +167,11 @@
       "collected_or_refreshed": 7,
       "quality_counts": {
         "official_manager": 0,
-        "dual_public": 40,
+        "dual_public": 41,
         "single_public": 0
       },
-      "latest_expected": "2026-12-23",
-      "latest_verified": "2026-12-23"
+      "latest_expected": "2026-12-24",
+      "latest_verified": "2026-12-24"
     }
   },
   "method": "daily change in cleared shares × same-day per-unit NAV; indicative estimate, not actual cash flow",
@@ -184,9 +184,9 @@
       "official_notice": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-11-25/510050_20261125_6HA6.pdf"
     }
   ],
-  "latest_clearing_date": "2026-12-23",
-  "nav_rows": 378,
-  "provisional_daily_flow_rows": 346,
+  "latest_clearing_date": "2026-12-24",
+  "nav_rows": 387,
+  "provisional_daily_flow_rows": 355,
   "flow_complete": {
     "baseline_8": {
       "1": true,
